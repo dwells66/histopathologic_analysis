@@ -1,1 +1,0 @@
-# Visuals Generated from Analysis
