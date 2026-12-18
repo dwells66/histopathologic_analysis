@@ -5,6 +5,7 @@ pip install -r requirements.txt
 bash reproduce.sh
 ```
 ## Problem Statement
+Artificial intelligence has been identified as a potential tool in analyzing medical imaging data in fields such as radiology and pathology specifically for diagnosis. Many studies such as Fell et al. have shown that AI models can be highly effective at identifying malignancies in histology slides. I would like to learn more about how AI can be used for this purpose and the ways that a pathologist may utilize AI including where it is most likely to make mistakes. In order to investigate this, I wanted to use AI to optimize a ResNet model, an established CNN, for the purpose of identifying metastatic tissue in histopathology slides and assess its effectives. 
 
 ## Dataset
 
