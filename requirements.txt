@@ -1,0 +1,9 @@
+# Python 3.9+. For a GPU build of PyTorch, use the command for your CUDA version from
+# https://pytorch.org/get-started/locally/ (on Google Colab, torch and torchvision are preinstalled).
+torch>=2.0
+torchvision>=0.15
+numpy
+h5py
+pillow
+matplotlib
+gdown
