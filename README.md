@@ -11,3 +11,5 @@ bash reproduce.sh
 ## Algorithms
 
 ## Results and Visuals
+
+![Accuracy, negative log likelihood, and area under the curve (AUC) during optimization of ResNet-18, ResNet-34, and ResNet-50 models with stochastic gradient descent (SGD).](results/sgd_validation_over_training.png)
