@@ -1,5 +1,9 @@
 # Histopathologic Analysis with ResNet Models
 
+Command to reproduce analysis
+
+[data/README.md](data/README.md) contains information about how to obtain the data
+
 ```bash
 pip install -r requirements.txt
 bash reproduce.sh
