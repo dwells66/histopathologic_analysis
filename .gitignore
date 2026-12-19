@@ -17,6 +17,8 @@ shapley/
 figures/
 *.png
 *.pdf
+!results/
+!results/*.png
 
 # Secrets
 .env
