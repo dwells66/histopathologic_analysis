@@ -31,7 +31,7 @@ Figure 3: Confusion matrix for ResNet-34 optimized with Adam compared to when op
 ![Class activation maps for eight example images from Adam optimized models. Similar looking images are grouped into sets of four with classifications of true positive, false positive, true negative, and false negative.](results/cam_grid_groups.png)
 Figure 4: Class activation maps for eight example images from Adam optimized model. Similar looking images are grouped into sets of four with classifications of true positive, false positive, true negative, and false negative.
 ![Shapley maps of the eight images from the CAM images for comparison.](results/shapley_grid_groups.png)
-Figure 4: Shapley value maps for eight example images from Adam optimized model. Similar looking images are grouped into sets of four with classifications of true positive, false positive, true negative, and false negative.
+Figure 5: Shapley value maps for eight example images from Adam optimized model. Similar looking images are grouped into sets of four with classifications of true positive, false positive, true negative, and false negative.
 
 ### References
 Fell, C., Mohammadi, M., Morrison, D., Arandjelović, O., Syed, S., Konanahalli, P., Bell, S., Bryson, G., Harrison, D. J., & Harris-Birtill, D. (2023). Detection of malignancy in whole slide images of endometrial cancer biopsies using artificial intelligence. PloS one, 18(3), e0282577. https://doi.org/10.1371/journal.pone.0282577
